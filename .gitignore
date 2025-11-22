@@ -41,3 +41,9 @@ htmlcov/
 
 # Pytest
 .pytest_cache/
+
+# --- Added for AI Agent ---
+data/
+models/
+*.pth
+*.csv

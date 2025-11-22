@@ -1,7 +1,7 @@
 import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader, Dataset
-from typing import Tuple, List
+from typing import Tuple, List, Dict
 import numpy as np
 from sklearn.model_selection import train_test_split
 from ..model.rugpull_detector import RugPullDetector
