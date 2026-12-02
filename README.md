@@ -169,10 +169,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 For support, please open an issue in the repository or contact the maintainers.
 
-## Authors
-
-- @aybanda - Initial work and maintenance
-
 ## Acknowledgments
 
 - BEPRO Network for the project initiative
