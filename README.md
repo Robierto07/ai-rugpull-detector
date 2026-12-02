@@ -165,6 +165,12 @@ limitations under the License.
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
+## Author
+
+@aybanda - Initial work and maintenance
+
+@Robierto07 - Co-author / Development
+
 ## Support
 
 For support, please open an issue in the repository or contact the maintainers.
